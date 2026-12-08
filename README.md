@@ -26,7 +26,7 @@ console output, report files).
 8. [Using this repository with Git](#8-using-this-repository-with-git)
 9. [Reproducibility notes](#9-reproducibility-notes)
 10. [Troubleshooting](#10-troubleshooting)
-11. 
+
 ## Data availability
 
 - `data/` — aggregated results: 15 CSV files, one row per run plus
