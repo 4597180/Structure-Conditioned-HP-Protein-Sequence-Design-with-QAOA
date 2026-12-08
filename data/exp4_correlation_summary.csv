@@ -1,0 +1,13 @@
+descriptor,outcome,spearman_rho,p_value
+contact_count,mean_P_Gstar,nan,nan
+contact_count,mean_expG,nan,nan
+contact_count,mean_N_eff,nan,nan
+contact_count,mean_progress,nan,nan
+G_star,mean_P_Gstar,0.7999999999999999,0.10408803866182788
+G_star,mean_expG,0.8999999999999998,0.03738607346849874
+G_star,mean_N_eff,-0.3,0.6238376647810728
+G_star,mean_progress,0.7,0.1881204043741873
+uniform_P_Gstar,mean_P_Gstar,0.9746794344808963,0.004818230468198566
+uniform_P_Gstar,mean_expG,0.8720815992723809,0.05385421772754211
+uniform_P_Gstar,mean_N_eff,0.4103913408340617,0.4925357817027974
+uniform_P_Gstar,mean_progress,0.5642880936468347,0.32172333582430024
