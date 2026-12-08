@@ -26,6 +26,20 @@ console output, report files).
 8. [Using this repository with Git](#8-using-this-repository-with-git)
 9. [Reproducibility notes](#9-reproducibility-notes)
 10. [Troubleshooting](#10-troubleshooting)
+11. 
+## Data availability
+
+- `data/` — aggregated results: 15 CSV files, one row per run plus
+  per-condition and per-target summaries. Every number in the paper is
+  derived from these tables. See [`data/README.md`](data/README.md) for the
+  field dictionary and unit conventions.
+- Run-level archive — full final distributions over all `2^N` basis states,
+  per-generation traces, optimised circuit angles and problem definitions
+  (1746 files, 20.9 MB):
+  [SCHPSD-QAOA_data_v1.0.zip](https://github.com/4597180/Structure-Conditioned-HP-Protein-Sequence-Design-with-QAOA/releases/download/v1.0/SCHPSD-QAOA_data_v1.0.zip)
+  (release [v1.0](https://github.com/4597180/Structure-Conditioned-HP-Protein-Sequence-Design-with-QAOA/releases/tag/v1.0))
+
+---
 
 ---
 
